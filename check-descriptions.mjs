@@ -145,3 +145,44 @@ if (problems.length) {
 }
 
 console.log("\nлимиты соблюдены, повторов сверх нормы нет");
+
+// С ключом --write таблица ниже переписывается в конец DESCRIPTIONS.md,
+// чтобы цифры в файле были замером, а не пересказом.
+if (process.argv.includes("--write")) {
+  const rows = [];
+  for (const name of REQUIRED) {
+    const pair = byLang.get(name) || {};
+    const short = pair.short || "";
+    const long = pair.long || "";
+    const insta = (long.match(/instagram/gi) || []).length;
+    const top = topWords(long);
+    const worst = top.length ? top[0][1] : 0;
+    rows.push(`| ${name} | ${short.length} | ${LIMIT_SHORT - short.length} | ${long.length} | ${insta} | ${worst} |`);
+  }
+  const now = new Date();
+  const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  const section = [
+    "",
+    "---",
+    "",
+    "## Проверка (замер)",
+    "",
+    "Вывод `node check-descriptions.mjs` на " + today + ". Переписывается",
+    "ключом `node check-descriptions.mjs --write`, вручную не править.",
+    "",
+    "| Язык | Краткое, знаков | Запас до " + LIMIT_SHORT + " | Полное, знаков | «Instagram» | Макс. повтор слова |",
+    "|---|---|---|---|---|---|",
+    ...rows,
+    "",
+    "Порог повторов: " + LIMIT_REPEAT + " для значимых слов (служебные не считаются), " +
+      LIMIT_INSTA + " для «Instagram».",
+    ""
+  ].join("\n");
+
+  const marker = "\n## Проверка (замер)";
+  const md = fs.readFileSync(SRC, "utf8");
+  const cut = md.indexOf(marker);
+  const head = (cut >= 0 ? md.slice(0, cut) : md).replace(/\s*---\s*$/, "");
+  fs.writeFileSync(SRC, head + section, "utf8");
+  console.log("таблица замера записана в DESCRIPTIONS.md");
+}
