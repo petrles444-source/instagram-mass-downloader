@@ -1,0 +1,612 @@
+{
+  "extName": {
+    "message": "Instagram Mass Downloader"
+  },
+  "extDesc": {
+    "message": "Scarica foto e video dai post Instagram disponibili: un singolo post, i più recenti, i migliori per like, l'intero profilo."
+  },
+  "panelSubtitle": {
+    "message": "Download di massa"
+  },
+  "closePanel": {
+    "message": "Chiudi il pannello"
+  },
+  "openProfile": {
+    "message": "Apri un profilo Instagram per il download di massa."
+  },
+  "statsLabel": {
+    "message": "Statistiche del profilo"
+  },
+  "postsInProfile": {
+    "message": "Post nel profilo"
+  },
+  "photo": {
+    "message": "Foto"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "countAll": {
+    "message": "Conta tutti i file"
+  },
+  "countAgain": {
+    "message": "Riconteggia"
+  },
+  "modeLabel": {
+    "message": "Selezione"
+  },
+  "modeRecent": {
+    "message": "Recenti"
+  },
+  "modeLikes": {
+    "message": "Top per like su tutto il profilo"
+  },
+  "modeRecentLikes": {
+    "message": "Top per like tra i recenti"
+  },
+  "downloadAll": {
+    "message": "Scarica tutto il profilo"
+  },
+  "limitLabel": {
+    "message": "Quanti post scaricare"
+  },
+  "windowLabel": {
+    "message": "Tra i post recenti"
+  },
+  "presetsLabel": {
+    "message": "Scelta rapida del numero di post"
+  },
+  "nPosts": {
+    "message": "$COUNT$ post",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "whatDownload": {
+    "message": "Cosa scaricare"
+  },
+  "typeBoth": {
+    "message": "Foto + video"
+  },
+  "firstPhoto": {
+    "message": "Solo la prima foto del carosello"
+  },
+  "firstVideo": {
+    "message": "Solo il primo video del carosello"
+  },
+  "firstBoth": {
+    "message": "Un file dal carosello · foto preferite"
+  },
+  "whereSave": {
+    "message": "Dove salvare"
+  },
+  "separateFolder": {
+    "message": "Cartella separata"
+  },
+  "zipArchive": {
+    "message": "Un unico archivio ZIP"
+  },
+  "more": {
+    "message": "Altre opzioni"
+  },
+  "exactDates": {
+    "message": "Controlla le date su tutto il profilo"
+  },
+  "latestPhoto": {
+    "message": "↓ Scarica l'ultima foto"
+  },
+  "latestVideo": {
+    "message": "↓ Scarica l'ultimo video"
+  },
+  "latestPost": {
+    "message": "↓ Scarica dall'ultimo post"
+  },
+  "submitSelection": {
+    "message": "Scarica la selezione"
+  },
+  "stop": {
+    "message": "Ferma"
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "progressLabel": {
+    "message": "Avanzamento del download"
+  },
+  "retryChecked": {
+    "message": "Scarica i verificati"
+  },
+  "loading": {
+    "message": "Caricamento da Instagram"
+  },
+  "limitError": {
+    "message": "Il numero di post da scaricare non deve superare il numero di post recenti per la selezione."
+  },
+  "retryDownload": {
+    "message": "Riprova il download"
+  },
+  "modeLikesAll": {
+    "message": "Confrontiamo i like di tutti i post disponibili del profilo."
+  },
+  "modeLikesExact": {
+    "message": "Controlliamo le date su tutto il profilo, poi confrontiamo i like tra il numero indicato di post recenti."
+  },
+  "modeLikesWindow": {
+    "message": "Tra i $COUNT$ post recenti sceglieremo fino a $LIMIT$ con più like.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "modeLikesShort": {
+    "message": "Confrontiamo i like tra il numero indicato di post recenti."
+  },
+  "modeAll": {
+    "message": "Scaricheremo tutti i file disponibili del profilo. Non serve indicare una quantità."
+  },
+  "modeExact": {
+    "message": "Controlliamo le date di tutti i post, anche se la griglia è riordinata."
+  },
+  "modeFast": {
+    "message": "Modalità rapida. Ci fermiamo quando troviamo abbastanza post recenti con i file scelti."
+  },
+  "submitPhotos": {
+    "message": "Scarica fino a $COUNT$ foto",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "submitPosts": {
+    "message": "Scarica da $COUNT$ post",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsNote": {
+    "message": "Foto e video sono contati dal contenuto dei post."
+  },
+  "statsFull": {
+    "message": "Su tutti i post disponibili, incluse le immagini dei caroselli."
+  },
+  "statsScope": {
+    "message": "Nella selezione: $COUNT$ post.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsSeen": {
+    "message": "Nei post visualizzati ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "stopDownload": {
+    "message": "Ferma il download"
+  },
+  "stopFound": {
+    "message": "Fermati ai trovati"
+  },
+  "finishCount": {
+    "message": "Termina il conteggio"
+  },
+  "downloadFound": {
+    "message": "Scarica i trovati"
+  },
+  "stoppingGrid": {
+    "message": "Sto fermando la scansione della griglia. Poi controllerò i post trovati ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "savingCount": {
+    "message": "Salvo il conteggio dei post verificati…"
+  },
+  "preparingDownload": {
+    "message": "Preparo il download dai post verificati…"
+  },
+  "closingZip": {
+    "message": "Chiudo lo ZIP con i file già aggiunti…"
+  },
+  "stoppingQueue": {
+    "message": "Fermo la coda. I download avviati restano in Chrome."
+  },
+  "cancelling": {
+    "message": "Annullamento…"
+  },
+  "readingGrid": {
+    "message": "Lettura della griglia del profilo…"
+  },
+  "checkedPhotos": {
+    "message": "Verificati: $CHECKED$. Foto: $PHOTOS$.",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      },
+      "photos": {
+        "content": "$2"
+      }
+    }
+  },
+  "gridFound": {
+    "message": "Post trovati nella griglia del profilo: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedCount": {
+    "message": "Post verificati: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedOf": {
+    "message": "Post verificati: $COUNT$ di $TOTAL$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "photosCount": {
+    "message": "Foto: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "videosCount": {
+    "message": "Video: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filteredFiles": {
+    "message": "File secondo il filtro: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshAfterReload": {
+    "message": "Ricarica la pagina dopo aver ricaricato l'estensione."
+  },
+  "savedOf": {
+    "message": "Salvati $SAVED$ di $TOTAL$",
+    "placeholders": {
+      "saved": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "zipAborted": {
+    "message": "La creazione dello ZIP è stata interrotta."
+  },
+  "zipProgress": {
+    "message": "Creazione ZIP. File aggiunti: $ZIPPED$ di $TOTAL$.",
+    "placeholders": {
+      "zipped": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "summaryStopped": {
+    "message": "Fermato. File salvati: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summarySaved": {
+    "message": "File salvati: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryZip": {
+    "message": "I file sono raccolti in un unico archivio ZIP."
+  },
+  "summaryChrome": {
+    "message": "Ancora in Chrome: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryFailed": {
+    "message": "Non salvati: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMisplaced": {
+    "message": "Chrome ha salvato in un'altra cartella: $COUNT$. Controlla il percorso nell'elenco dei download.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryUnread": {
+    "message": "Post non leggibili: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingLikes": {
+    "message": "Senza contatore di like: $COUNT$. Questi post vengono dopo gli altri.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingDates": {
+    "message": "Senza data di pubblicazione: $COUNT$. Questi post vengono dopo gli altri.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryDatesOrder": {
+    "message": "Le date nella griglia non sono in ordine. La selezione è basata sui post verificati."
+  },
+  "summaryReels": {
+    "message": "Impossibile leggere la scheda Reels separata."
+  },
+  "summaryChecked": {
+    "message": "Selezione dai post verificati ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "preparedFiles": {
+    "message": "File preparati: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadStopped": {
+    "message": "Download fermato."
+  },
+  "readingProfile": {
+    "message": "Lettura del profilo…"
+  },
+  "countInterrupted": {
+    "message": "Conteggio interrotto. $PROBLEM$ Post verificati: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "countPartial": {
+    "message": "Conteggio completato sui post verificati ($CHECKED$).",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsUpdated": {
+    "message": "Statistiche del profilo aggiornate."
+  },
+  "statsLimited": {
+    "message": "Statistiche sui dati disponibili. Instagram non ha fornito tutti i post o i file."
+  },
+  "readyToDownload": {
+    "message": "Pronti da scaricare: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkInterrupted": {
+    "message": "Verifica interrotta. $PROBLEM$ Post verificati: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMediaType": {
+    "message": "I post verificati non hanno file del tipo scelto."
+  },
+  "noPostsType": {
+    "message": "Il profilo non ha post disponibili del tipo scelto."
+  },
+  "countStopped": {
+    "message": "Conteggio fermato."
+  },
+  "instagramSlow": {
+    "message": "Instagram risponde lentamente. Riprova."
+  },
+  "instagramNoData": {
+    "message": "Impossibile ottenere i dati di Instagram. Controlla la connessione e ricarica la pagina."
+  },
+  "fileNotDetermined": {
+    "message": "Impossibile identificare il file. Apri l'immagine desiderata e riprova."
+  },
+  "saveFailed": {
+    "message": "Chrome non è riuscito a salvare il file."
+  },
+  "savedOtherFolder": {
+    "message": "File salvato. Chrome ha scelto un'altra cartella."
+  },
+  "photoSaved": {
+    "message": "Foto salvata"
+  },
+  "videoSaved": {
+    "message": "Video salvato"
+  },
+  "postFirst": {
+    "message": "Scarica il primo file del post"
+  },
+  "postOpen": {
+    "message": "Scarica la foto o il video aperto"
+  },
+  "openLoader": {
+    "message": "Apri il downloader del profilo"
+  },
+  "fromProfile": {
+    "message": "↓ Scarica dal profilo"
+  },
+  "tabRefresh": {
+    "message": "Ricarica la scheda Instagram e clicca di nuovo sull'icona"
+  },
+  "invalidTarget": {
+    "message": "Indirizzo o nome file non valido."
+  },
+  "secondTab": {
+    "message": "Impossibile aprire la seconda scheda del profilo."
+  },
+  "zipPath": {
+    "message": "Impossibile determinare il percorso dello ZIP."
+  },
+  "zipStart": {
+    "message": "Impossibile avviare la creazione dello ZIP."
+  },
+  "zipInactive": {
+    "message": "Il download ZIP non è più attivo."
+  },
+  "zipInvalid": {
+    "message": "Indirizzo ZIP non valido."
+  },
+  "zipSaveFailed": {
+    "message": "Chrome non è riuscito a salvare l'archivio ZIP."
+  },
+  "fileServerBusy": {
+    "message": "Il server dei file è temporaneamente non disponibile."
+  },
+  "zipNoSpace": {
+    "message": "Spazio insufficiente per creare l'archivio ZIP."
+  },
+  "zipFailed": {
+    "message": "Impossibile creare o salvare l'archivio ZIP."
+  },
+  "rateLimited": {
+    "message": "Instagram ha limitato temporaneamente le richieste. Riprova più tardi."
+  },
+  "signIn": {
+    "message": "Accedi a Instagram e assicurati che i post siano accessibili."
+  },
+  "instagramError": {
+    "message": "Instagram ha restituito l'errore $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "noLoginData": {
+    "message": "Instagram non ha restituito dati. Controlla l'accesso e ricarica la pagina."
+  },
+  "noPageData": {
+    "message": "Instagram non ha fornito dati per questa pagina."
+  },
+  "noWebData": {
+    "message": "La versione web di Instagram non ha fornito dati per questa pagina."
+  },
+  "noPostFiles": {
+    "message": "Instagram non ha fornito i file del post."
+  },
+  "noProfile": {
+    "message": "Instagram non ha fornito il profilo."
+  },
+  "privateProfile": {
+    "message": "I post di un profilo privato non sono accessibili."
+  },
+  "changedPostList": {
+    "message": "Instagram ha cambiato il formato dell'elenco dei post."
+  },
+  "noNextPage": {
+    "message": "Instagram non ha fornito la pagina successiva del profilo."
+  },
+  "postWithoutId": {
+    "message": "Instagram ha restituito un post senza identificatore."
+  },
+  "repeatedPage": {
+    "message": "Instagram ha ripetuto una pagina del profilo. Riprova più tardi."
+  },
+  "postNotDetermined": {
+    "message": "Impossibile identificare il post."
+  },
+  "gridMissing": {
+    "message": "La pagina del profilo non ha una griglia di post disponibile."
+  },
+  "profileChanged": {
+    "message": "Il profilo è cambiato durante la lettura dei post."
+  },
+  "postAddress": {
+    "message": "Impossibile determinare l'indirizzo del post."
+  },
+  "secondTabRead": {
+    "message": "Impossibile leggere la seconda scheda del profilo."
+  },
+  "serverTimeout": {
+    "message": "Il server ha impiegato troppo a rispondere."
+  },
+  "connectionLost": {
+    "message": "La connessione al server è stata interrotta."
+  },
+  "serverError": {
+    "message": "Il server ha restituito l'errore $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  }
+}

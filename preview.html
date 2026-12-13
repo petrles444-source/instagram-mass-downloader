@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Panel preview — Instagram Mass Downloader</title>
+<link rel="stylesheet" href="content.css">
+<style>
+  body { margin: 0; min-height: 100vh; background: #0b0b10; font-family: system-ui, sans-serif; }
+  .igdl-panel { inset: 20px 20px auto auto; position: absolute; }
+  .igdl-panel [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<section class="igdl-panel">
+  <header class="igdl-header">
+    <span class="igdl-brand" aria-hidden="true"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.6 7.5h2.1l1.3-2.6h6l1.3 2.6h2.1a3 3 0 0 1 3 3v5.6a3 3 0 0 1-3 3H5.6a3 3 0 0 1-3-3v-5.6a3 3 0 0 1 3-3Z"/><circle cx="12" cy="13.3" r="3.3"/></svg></span>
+    <div><h2 id="igdl-title">Instagram</h2><p data-profile>@studio</p></div>
+    <button type="button" class="igdl-close" aria-label="Закрыть панель"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </header>
+  <section class="igdl-stats" aria-label="Статистика профиля">
+    <dl class="igdl-metrics">
+      <div><dt>Постов в профиле</dt><dd>1 248</dd></div>
+      <div><dt>Фото</dt><dd>3 902</dd></div>
+      <div><dt>Видео</dt><dd>417</dd></div>
+    </dl>
+    <div class="igdl-stats-footer"><p class="igdl-hint">Посчитано по доступным публикациям</p>
+    <button type="button" class="igdl-text-button">Посчитать все файлы</button></div>
+  </section>
+  <form class="igdl-form">
+    <label class="igdl-field">Как отбирать
+      <select name="sort">
+        <option>Последние</option>
+        <option>Топ по лайкам во всём профиле</option>
+        <option>Топ по лайкам среди последних</option>
+      </select>
+    </label>
+    <label class="igdl-check igdl-all"><input name="all" type="checkbox"><span>Скачать весь профиль</span></label>
+    <div class="igdl-options" data-quantities>
+      <label class="igdl-field">Сколько постов скачать<input name="limit" type="number" value="100"></label>
+      <div class="igdl-presets" role="group" aria-label="Быстрый выбор количества постов">
+        <button type="button" aria-pressed="true">10</button>
+        <button type="button" aria-pressed="false">50</button>
+        <button type="button" aria-pressed="false">100</button>
+      </div>
+    </div>
+    <p class="igdl-hint" id="preview-hint">Скачает до 100 последних постов с фото. Быстрый режим.</p>
+    <fieldset>
+      <legend>Что скачать</legend>
+      <div class="igdl-segments">
+        <label><input type="radio" name="type" checked><span>Фото</span></label>
+        <label><input type="radio" name="type"><span>Видео</span></label>
+        <label><input type="radio" name="type"><span>Фото + видео</span></label>
+      </div>
+    </fieldset>
+    <label class="igdl-check igdl-first"><input type="checkbox" checked><span>Только первое фото из карусели</span></label>
+    <fieldset>
+      <legend>Куда сохранить</legend>
+      <div class="igdl-save-options">
+        <label class="igdl-check"><input type="checkbox"><span>Отдельная папка</span></label>
+        <label class="igdl-check"><input type="checkbox"><span>Один ZIP-архив</span></label>
+      </div>
+    </fieldset>
+    <details class="igdl-more">
+      <summary>Дополнительно</summary>
+      <label class="igdl-check"><input type="checkbox"><span>Проверить даты во всём профиле</span></label>
+      <button type="button" class="igdl-text-button">Скачать последний файл</button>
+    </details>
+    <div class="igdl-actions">
+      <button type="submit" class="igdl-primary">Скачать подборку</button>
+    </div>
+    <progress class="igdl-progress" value="42" max="100"></progress>
+    <p class="igdl-status" role="status">Проверено 42 поста: 96 фото, 11 видео</p>
+  </form>
+</section>
+<script>
+  const allBox = document.querySelector('input[name="all"]');
+  const quantities = document.querySelector('[data-quantities]');
+  const hint = document.getElementById('preview-hint');
+  const submit = document.querySelector('.igdl-primary');
+  allBox.addEventListener('change', () => {
+    quantities.classList.toggle('igdl-off', allBox.checked);
+    for (const element of quantities.querySelectorAll('input, button')) element.disabled = allBox.checked;
+    hint.textContent = allBox.checked
+      ? 'Скачаем все доступные файлы профиля. Количество указывать не нужно.'
+      : 'Скачает до 100 последних постов с фото. Быстрый режим.';
+    submit.textContent = allBox.checked ? 'Скачать весь профиль' : 'Скачать подборку';
+  });
+</script>
+</body>
+</html>

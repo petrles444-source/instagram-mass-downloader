@@ -1,0 +1,612 @@
+{
+  "extName": {
+    "message": "Instagram Mass Downloader"
+  },
+  "extDesc": {
+    "message": "从可访问的 Instagram 帖子下载照片和视频：单条帖子、最新、按点赞排名、整个个人主页。"
+  },
+  "panelSubtitle": {
+    "message": "批量下载"
+  },
+  "closePanel": {
+    "message": "关闭面板"
+  },
+  "openProfile": {
+    "message": "打开 Instagram 个人主页以批量下载。"
+  },
+  "statsLabel": {
+    "message": "主页统计"
+  },
+  "postsInProfile": {
+    "message": "主页帖子数"
+  },
+  "photo": {
+    "message": "照片"
+  },
+  "video": {
+    "message": "视频"
+  },
+  "countAll": {
+    "message": "统计所有文件"
+  },
+  "countAgain": {
+    "message": "重新统计"
+  },
+  "modeLabel": {
+    "message": "筛选方式"
+  },
+  "modeRecent": {
+    "message": "最新"
+  },
+  "modeLikes": {
+    "message": "整个主页按点赞排序"
+  },
+  "modeRecentLikes": {
+    "message": "最新帖子中按点赞排序"
+  },
+  "downloadAll": {
+    "message": "下载整个主页"
+  },
+  "limitLabel": {
+    "message": "下载多少条帖子"
+  },
+  "windowLabel": {
+    "message": "在最新帖子中"
+  },
+  "presetsLabel": {
+    "message": "快速选择帖子数量"
+  },
+  "nPosts": {
+    "message": "$COUNT$ 条帖子",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "whatDownload": {
+    "message": "下载内容"
+  },
+  "typeBoth": {
+    "message": "照片 + 视频"
+  },
+  "firstPhoto": {
+    "message": "仅轮播中的第一张照片"
+  },
+  "firstVideo": {
+    "message": "仅轮播中的第一个视频"
+  },
+  "firstBoth": {
+    "message": "轮播中的一个文件 · 优先照片"
+  },
+  "whereSave": {
+    "message": "保存位置"
+  },
+  "separateFolder": {
+    "message": "单独文件夹"
+  },
+  "zipArchive": {
+    "message": "单个 ZIP 压缩包"
+  },
+  "more": {
+    "message": "更多选项"
+  },
+  "exactDates": {
+    "message": "检查整个主页的日期"
+  },
+  "latestPhoto": {
+    "message": "↓ 下载最新照片"
+  },
+  "latestVideo": {
+    "message": "↓ 下载最新视频"
+  },
+  "latestPost": {
+    "message": "↓ 从最新帖子下载"
+  },
+  "submitSelection": {
+    "message": "下载所选"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "progressLabel": {
+    "message": "下载进度"
+  },
+  "retryChecked": {
+    "message": "下载已检查项"
+  },
+  "loading": {
+    "message": "正在从 Instagram 加载"
+  },
+  "limitError": {
+    "message": "要下载的帖子数不能超过用于筛选的最新帖子数。"
+  },
+  "retryDownload": {
+    "message": "重试下载"
+  },
+  "modeLikesAll": {
+    "message": "将比较主页中所有可访问帖子的点赞数。"
+  },
+  "modeLikesExact": {
+    "message": "将检查整个主页的日期，然后在指定数量的最新帖子中比较点赞数。"
+  },
+  "modeLikesWindow": {
+    "message": "将从最新 $COUNT$ 条帖子中选出点赞最多的至多 $LIMIT$ 条。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "modeLikesShort": {
+    "message": "将在指定数量的最新帖子中比较点赞数。"
+  },
+  "modeAll": {
+    "message": "将下载主页中所有可访问的文件，无需填写数量。"
+  },
+  "modeExact": {
+    "message": "将检查所有帖子的日期，即使网格顺序被打乱。"
+  },
+  "modeFast": {
+    "message": "快速模式。找到足够多包含所选文件的最新帖子后即停止。"
+  },
+  "submitPhotos": {
+    "message": "下载最多 $COUNT$ 张照片",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "submitPosts": {
+    "message": "从 $COUNT$ 条帖子下载",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsNote": {
+    "message": "照片和视频按帖子内容统计。"
+  },
+  "statsFull": {
+    "message": "统计所有可访问帖子，包括轮播图片。"
+  },
+  "statsScope": {
+    "message": "在筛选范围内：$COUNT$ 条帖子。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsSeen": {
+    "message": "在已查看的帖子中（$COUNT$）。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "stopDownload": {
+    "message": "停止下载"
+  },
+  "stopFound": {
+    "message": "停在已找到的"
+  },
+  "finishCount": {
+    "message": "结束统计"
+  },
+  "downloadFound": {
+    "message": "下载已找到的"
+  },
+  "stoppingGrid": {
+    "message": "正在停止扫描网格。接下来检查已找到的帖子（$COUNT$）。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "savingCount": {
+    "message": "正在保存已检查帖子的统计…"
+  },
+  "preparingDownload": {
+    "message": "正在准备从已检查帖子下载…"
+  },
+  "closingZip": {
+    "message": "正在关闭已添加文件的 ZIP…"
+  },
+  "stoppingQueue": {
+    "message": "正在停止队列。已开始的下载会保留在 Chrome 中。"
+  },
+  "cancelling": {
+    "message": "正在取消…"
+  },
+  "readingGrid": {
+    "message": "正在读取主页网格…"
+  },
+  "checkedPhotos": {
+    "message": "已检查：$CHECKED$。照片：$PHOTOS$。",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      },
+      "photos": {
+        "content": "$2"
+      }
+    }
+  },
+  "gridFound": {
+    "message": "主页网格中找到帖子：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedCount": {
+    "message": "已检查帖子：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedOf": {
+    "message": "已检查帖子：$COUNT$ / $TOTAL$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "photosCount": {
+    "message": "照片：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "videosCount": {
+    "message": "视频：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filteredFiles": {
+    "message": "符合筛选的文件：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshAfterReload": {
+    "message": "重新加载扩展后请刷新页面。"
+  },
+  "savedOf": {
+    "message": "已保存 $SAVED$ / $TOTAL$",
+    "placeholders": {
+      "saved": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "zipAborted": {
+    "message": "ZIP 打包已中断。"
+  },
+  "zipProgress": {
+    "message": "正在打包 ZIP。已添加文件：$ZIPPED$ / $TOTAL$。",
+    "placeholders": {
+      "zipped": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "summaryStopped": {
+    "message": "已停止。已保存文件：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summarySaved": {
+    "message": "已保存文件：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryZip": {
+    "message": "文件已打包为一个 ZIP 压缩包。"
+  },
+  "summaryChrome": {
+    "message": "仍在 Chrome 中：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryFailed": {
+    "message": "保存失败：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMisplaced": {
+    "message": "Chrome 保存到了其他文件夹：$COUNT$。请在下载列表中检查路径。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryUnread": {
+    "message": "无法读取的帖子：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingLikes": {
+    "message": "无点赞计数：$COUNT$。这些帖子排在后面。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingDates": {
+    "message": "无发布日期：$COUNT$。这些帖子排在后面。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryDatesOrder": {
+    "message": "网格中的日期顺序不正确。已按已检查帖子进行筛选。"
+  },
+  "summaryReels": {
+    "message": "无法读取单独的 Reels 标签页。"
+  },
+  "summaryChecked": {
+    "message": "从已检查帖子中筛选（$COUNT$）。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "preparedFiles": {
+    "message": "已准备文件：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadStopped": {
+    "message": "下载已停止。"
+  },
+  "readingProfile": {
+    "message": "正在读取主页…"
+  },
+  "countInterrupted": {
+    "message": "统计已中断。$PROBLEM$ 已检查帖子：$CHECKED$。",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "countPartial": {
+    "message": "已按已检查帖子完成统计（$CHECKED$）。",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsUpdated": {
+    "message": "主页统计已更新。"
+  },
+  "statsLimited": {
+    "message": "统计基于可用数据。Instagram 未提供全部帖子或文件。"
+  },
+  "readyToDownload": {
+    "message": "可下载：$COUNT$。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkInterrupted": {
+    "message": "检查已中断。$PROBLEM$ 已检查帖子：$CHECKED$。",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMediaType": {
+    "message": "已检查的帖子中没有所选类型的文件。"
+  },
+  "noPostsType": {
+    "message": "主页中没有所选类型的可用帖子。"
+  },
+  "countStopped": {
+    "message": "统计已停止。"
+  },
+  "instagramSlow": {
+    "message": "Instagram 响应缓慢，请重试。"
+  },
+  "instagramNoData": {
+    "message": "无法获取 Instagram 数据。请检查网络连接并刷新页面。"
+  },
+  "fileNotDetermined": {
+    "message": "无法确定文件。请打开所需画面后重试。"
+  },
+  "saveFailed": {
+    "message": "Chrome 无法保存文件。"
+  },
+  "savedOtherFolder": {
+    "message": "文件已保存。Chrome 选择了其他文件夹。"
+  },
+  "photoSaved": {
+    "message": "照片已保存"
+  },
+  "videoSaved": {
+    "message": "视频已保存"
+  },
+  "postFirst": {
+    "message": "下载帖子的第一个文件"
+  },
+  "postOpen": {
+    "message": "下载打开的照片或视频"
+  },
+  "openLoader": {
+    "message": "打开主页下载器"
+  },
+  "fromProfile": {
+    "message": "↓ 从主页下载"
+  },
+  "tabRefresh": {
+    "message": "请刷新 Instagram 标签页，然后再次点击图标"
+  },
+  "invalidTarget": {
+    "message": "地址或文件名无效。"
+  },
+  "secondTab": {
+    "message": "无法打开第二个主页标签页。"
+  },
+  "zipPath": {
+    "message": "无法确定 ZIP 路径。"
+  },
+  "zipStart": {
+    "message": "无法开始 ZIP 打包。"
+  },
+  "zipInactive": {
+    "message": "ZIP 下载已不再活跃。"
+  },
+  "zipInvalid": {
+    "message": "ZIP 地址无效。"
+  },
+  "zipSaveFailed": {
+    "message": "Chrome 无法保存 ZIP 压缩包。"
+  },
+  "fileServerBusy": {
+    "message": "文件服务器暂时不可用。"
+  },
+  "zipNoSpace": {
+    "message": "没有足够空间创建 ZIP 压缩包。"
+  },
+  "zipFailed": {
+    "message": "无法创建或保存 ZIP 压缩包。"
+  },
+  "rateLimited": {
+    "message": "Instagram 暂时限制了请求，请稍后再试。"
+  },
+  "signIn": {
+    "message": "请登录 Instagram 并确认帖子对你可见。"
+  },
+  "instagramError": {
+    "message": "Instagram 返回错误 $STATUS$。",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "noLoginData": {
+    "message": "Instagram 未返回数据。请检查登录状态并刷新页面。"
+  },
+  "noPageData": {
+    "message": "Instagram 未提供此页面的数据。"
+  },
+  "noWebData": {
+    "message": "Instagram 网页版未提供此页面的数据。"
+  },
+  "noPostFiles": {
+    "message": "Instagram 未提供帖子文件。"
+  },
+  "noProfile": {
+    "message": "Instagram 未提供主页。"
+  },
+  "privateProfile": {
+    "message": "私密主页的帖子对你不可见。"
+  },
+  "changedPostList": {
+    "message": "Instagram 更改了帖子列表格式。"
+  },
+  "noNextPage": {
+    "message": "Instagram 未提供主页的下一页。"
+  },
+  "postWithoutId": {
+    "message": "Instagram 返回了没有标识的帖子。"
+  },
+  "repeatedPage": {
+    "message": "Instagram 重复了主页页面，请稍后重试。"
+  },
+  "postNotDetermined": {
+    "message": "无法确定帖子。"
+  },
+  "gridMissing": {
+    "message": "主页页面没有可用的帖子网格。"
+  },
+  "profileChanged": {
+    "message": "读取帖子时主页发生了切换。"
+  },
+  "postAddress": {
+    "message": "无法确定帖子地址。"
+  },
+  "secondTabRead": {
+    "message": "无法读取第二个主页标签页。"
+  },
+  "serverTimeout": {
+    "message": "服务器响应超时。"
+  },
+  "connectionLost": {
+    "message": "与服务器的连接中断。"
+  },
+  "serverError": {
+    "message": "服务器返回错误 $STATUS$。",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  }
+}

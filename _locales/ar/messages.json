@@ -1,0 +1,612 @@
+{
+  "extName": {
+    "message": "Instagram Mass Downloader"
+  },
+  "extDesc": {
+    "message": "يُنزّل الصور والفيديوهات من منشورات إنستغرام المتاحة: منشور واحد، الأحدث، الأعلى إعجابًا، الملف الشخصي كاملًا."
+  },
+  "panelSubtitle": {
+    "message": "تنزيل جماعي"
+  },
+  "closePanel": {
+    "message": "إغلاق اللوحة"
+  },
+  "openProfile": {
+    "message": "افتح ملفًا شخصيًا على إنستغرام للتنزيل الجماعي."
+  },
+  "statsLabel": {
+    "message": "إحصاءات الملف الشخصي"
+  },
+  "postsInProfile": {
+    "message": "المنشورات في الملف"
+  },
+  "photo": {
+    "message": "صور"
+  },
+  "video": {
+    "message": "فيديو"
+  },
+  "countAll": {
+    "message": "عدّ كل الملفات"
+  },
+  "countAgain": {
+    "message": "إعادة العدّ"
+  },
+  "modeLabel": {
+    "message": "طريقة الاختيار"
+  },
+  "modeRecent": {
+    "message": "الأحدث"
+  },
+  "modeLikes": {
+    "message": "الأعلى إعجابًا في الملف كله"
+  },
+  "modeRecentLikes": {
+    "message": "الأعلى إعجابًا بين الأحدث"
+  },
+  "downloadAll": {
+    "message": "تنزيل الملف الشخصي كاملًا"
+  },
+  "limitLabel": {
+    "message": "كم منشورًا تُنزّل"
+  },
+  "windowLabel": {
+    "message": "بين أحدث المنشورات"
+  },
+  "presetsLabel": {
+    "message": "اختيار سريع لعدد المنشورات"
+  },
+  "nPosts": {
+    "message": "$COUNT$ منشورًا",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "whatDownload": {
+    "message": "ماذا تُنزّل"
+  },
+  "typeBoth": {
+    "message": "صور + فيديو"
+  },
+  "firstPhoto": {
+    "message": "أول صورة فقط من الكاروسيل"
+  },
+  "firstVideo": {
+    "message": "أول فيديو فقط من الكاروسيل"
+  },
+  "firstBoth": {
+    "message": "ملف واحد من الكاروسيل · الصور أولًا"
+  },
+  "whereSave": {
+    "message": "أين تحفظ"
+  },
+  "separateFolder": {
+    "message": "مجلد منفصل"
+  },
+  "zipArchive": {
+    "message": "أرشيف ZIP واحد"
+  },
+  "more": {
+    "message": "خيارات أكثر"
+  },
+  "exactDates": {
+    "message": "تحقّق من التواريخ في الملف كله"
+  },
+  "latestPhoto": {
+    "message": "↓ نزّل أحدث صورة"
+  },
+  "latestVideo": {
+    "message": "↓ نزّل أحدث فيديو"
+  },
+  "latestPost": {
+    "message": "↓ نزّل من أحدث منشور"
+  },
+  "submitSelection": {
+    "message": "نزّل المختار"
+  },
+  "stop": {
+    "message": "إيقاف"
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "progressLabel": {
+    "message": "تقدم التنزيل"
+  },
+  "retryChecked": {
+    "message": "نزّل المُتحقَّق منه"
+  },
+  "loading": {
+    "message": "جارٍ التحميل من إنستغرام"
+  },
+  "limitError": {
+    "message": "يجب ألا يتجاوز عدد المنشورات المطلوب تنزيلها عدد أحدث المنشورات للاختيار."
+  },
+  "retryDownload": {
+    "message": "إعادة التنزيل"
+  },
+  "modeLikesAll": {
+    "message": "سنقارن الإعجابات بجميع منشورات الملف المتاحة."
+  },
+  "modeLikesExact": {
+    "message": "سنتحقق من التواريخ في الملف كله، ثم نقارن الإعجابات بين العدد المحدد من أحدث المنشورات."
+  },
+  "modeLikesWindow": {
+    "message": "من أحدث $COUNT$ منشورًا سنختار حتى $LIMIT$ الأكثر إعجابًا.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "modeLikesShort": {
+    "message": "سنقارن الإعجابات بين العدد المحدد من أحدث المنشورات."
+  },
+  "modeAll": {
+    "message": "سننزّل كل ملفات الملف الشخصي المتاحة. لا حاجة لتحديد العدد."
+  },
+  "modeExact": {
+    "message": "سنتحقق من تواريخ كل المنشورات حتى لو أُعيد ترتيب الشبكة."
+  },
+  "modeFast": {
+    "message": "وضع سريع. سنتوقف عندما نجد منشورات حديثة كافية بالملفات المختارة."
+  },
+  "submitPhotos": {
+    "message": "نزّل حتى $COUNT$ صورة",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "submitPosts": {
+    "message": "نزّل من $COUNT$ منشورًا",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsNote": {
+    "message": "تُحسب الصور والفيديوهات من محتوى المنشورات."
+  },
+  "statsFull": {
+    "message": "عبر كل المنشورات المتاحة، بما فيها صور الكاروسيل."
+  },
+  "statsScope": {
+    "message": "ضمن الاختيار: $COUNT$ منشورًا.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsSeen": {
+    "message": "في المنشورات التي شوهدت ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "stopDownload": {
+    "message": "إيقاف التنزيل"
+  },
+  "stopFound": {
+    "message": "التوقف عند الموجود"
+  },
+  "finishCount": {
+    "message": "إنهاء العدّ"
+  },
+  "downloadFound": {
+    "message": "نزّل ما وُجد"
+  },
+  "stoppingGrid": {
+    "message": "أوقف مسح الشبكة. بعدها سأتحقق من المنشورات الموجودة ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "savingCount": {
+    "message": "أحفظ عدّ المنشورات المُتحقَّق منها…"
+  },
+  "preparingDownload": {
+    "message": "أحضّر التنزيل من المنشورات المُتحقَّق منها…"
+  },
+  "closingZip": {
+    "message": "أغلق ZIP بالملفات المضافة…"
+  },
+  "stoppingQueue": {
+    "message": "أوقف قائمة الانتظار. التنزيلات التي بدأت تبقى في Chrome."
+  },
+  "cancelling": {
+    "message": "جارٍ الإلغاء…"
+  },
+  "readingGrid": {
+    "message": "أقرأ شبكة الملف…"
+  },
+  "checkedPhotos": {
+    "message": "المُتحقَّق منه: $CHECKED$. الصور: $PHOTOS$.",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      },
+      "photos": {
+        "content": "$2"
+      }
+    }
+  },
+  "gridFound": {
+    "message": "المنشورات الموجودة في شبكة الملف: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedCount": {
+    "message": "المنشورات المُتحقَّق منها: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedOf": {
+    "message": "المنشورات المُتحقَّق منها: $COUNT$ من $TOTAL$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "photosCount": {
+    "message": "الصور: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "videosCount": {
+    "message": "الفيديو: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filteredFiles": {
+    "message": "الملفات وفق التصفية: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshAfterReload": {
+    "message": "أعد تحميل الصفحة بعد إعادة تحميل الإضافة."
+  },
+  "savedOf": {
+    "message": "حُفظ $SAVED$ من $TOTAL$",
+    "placeholders": {
+      "saved": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "zipAborted": {
+    "message": "توقّف إنشاء ZIP."
+  },
+  "zipProgress": {
+    "message": "إنشاء ZIP. الملفات المضافة: $ZIPPED$ من $TOTAL$.",
+    "placeholders": {
+      "zipped": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "summaryStopped": {
+    "message": "تم الإيقاف. الملفات المحفوظة: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summarySaved": {
+    "message": "الملفات المحفوظة: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryZip": {
+    "message": "جُمعت الملفات في أرشيف ZIP واحد."
+  },
+  "summaryChrome": {
+    "message": "ما زال في Chrome: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryFailed": {
+    "message": "تعذّر الحفظ: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMisplaced": {
+    "message": "حفظ Chrome في مجلد آخر: $COUNT$. تحقق من المسار في قائمة التنزيلات.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryUnread": {
+    "message": "تعذّرت قراءة منشورات: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingLikes": {
+    "message": "بدون عدّاد إعجابات: $COUNT$. تأتي هذه المنشورات بعد غيرها.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingDates": {
+    "message": "بدون تاريخ نشر: $COUNT$. تأتي هذه المنشورات بعد غيرها.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryDatesOrder": {
+    "message": "تواريخ الشبكة غير مرتبة. تم الاختيار من المنشورات المُتحقَّق منها."
+  },
+  "summaryReels": {
+    "message": "تعذّرت قراءة تبويب Reels المنفصل."
+  },
+  "summaryChecked": {
+    "message": "اختيار من المنشورات المُتحقَّق منها ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "preparedFiles": {
+    "message": "الملفات المُهيّأة: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadStopped": {
+    "message": "توقف التنزيل."
+  },
+  "readingProfile": {
+    "message": "أقرأ الملف الشخصي…"
+  },
+  "countInterrupted": {
+    "message": "توقف العدّ. $PROBLEM$ المنشورات المُتحقَّق منها: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "countPartial": {
+    "message": "اكتمل العدّ على المنشورات المُتحقَّق منها ($CHECKED$).",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsUpdated": {
+    "message": "تم تحديث إحصاءات الملف."
+  },
+  "statsLimited": {
+    "message": "إحصاءات حسب البيانات المتاحة. لم يوفّر إنستغرام كل المنشورات أو الملفات."
+  },
+  "readyToDownload": {
+    "message": "جاهز للتنزيل: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkInterrupted": {
+    "message": "توقف التحقق. $PROBLEM$ المنشورات المُتحقَّق منها: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMediaType": {
+    "message": "لا توجد في المنشورات المُتحقَّق منها ملفات من النوع المختار."
+  },
+  "noPostsType": {
+    "message": "لا توجد في الملف منشورات متاحة من النوع المختار."
+  },
+  "countStopped": {
+    "message": "توقف العدّ."
+  },
+  "instagramSlow": {
+    "message": "إنستغرام بطيء في الاستجابة. حاول مجددًا."
+  },
+  "instagramNoData": {
+    "message": "تعذّر الحصول على بيانات إنستغرام. تحقق من الاتصال وأعد تحميل الصفحة."
+  },
+  "fileNotDetermined": {
+    "message": "تعذّر تحديد الملف. افتح الصورة المطلوبة وحاول مجددًا."
+  },
+  "saveFailed": {
+    "message": "لم يستطع Chrome حفظ الملف."
+  },
+  "savedOtherFolder": {
+    "message": "حُفظ الملف. اختار Chrome مجلدًا آخر."
+  },
+  "photoSaved": {
+    "message": "حُفظت الصورة"
+  },
+  "videoSaved": {
+    "message": "حُفظ الفيديو"
+  },
+  "postFirst": {
+    "message": "نزّل أول ملف في المنشور"
+  },
+  "postOpen": {
+    "message": "نزّل الصورة أو الفيديو المفتوح"
+  },
+  "openLoader": {
+    "message": "افتح مُنزّل الملف"
+  },
+  "fromProfile": {
+    "message": "↓ نزّل من الملف"
+  },
+  "tabRefresh": {
+    "message": "أعد تحميل تبويب إنستغرام وانقر الأيقونة مجددًا"
+  },
+  "invalidTarget": {
+    "message": "عنوان أو اسم ملف غير صالح."
+  },
+  "secondTab": {
+    "message": "تعذّر فتح تبويب الملف الثاني."
+  },
+  "zipPath": {
+    "message": "تعذّر تحديد مسار ZIP."
+  },
+  "zipStart": {
+    "message": "تعذّر بدء إنشاء ZIP."
+  },
+  "zipInactive": {
+    "message": "تنزيل ZIP لم يعد نشطًا."
+  },
+  "zipInvalid": {
+    "message": "عنوان ZIP غير صالح."
+  },
+  "zipSaveFailed": {
+    "message": "لم يستطع Chrome حفظ أرشيف ZIP."
+  },
+  "fileServerBusy": {
+    "message": "خادم الملفات غير متاح مؤقتًا."
+  },
+  "zipNoSpace": {
+    "message": "لا توجد مساحة كافية لإنشاء أرشيف ZIP."
+  },
+  "zipFailed": {
+    "message": "تعذّر إنشاء أرشيف ZIP أو حفظه."
+  },
+  "rateLimited": {
+    "message": "حدّ إنستغرام الطلبات مؤقتًا. حاول لاحقًا."
+  },
+  "signIn": {
+    "message": "سجّل الدخول إلى إنستغرام وتأكد من أن المنشورات متاحة لك."
+  },
+  "instagramError": {
+    "message": "أعاد إنستغرام الخطأ $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "noLoginData": {
+    "message": "لم يُعِد إنستغرام بيانات. تحقق من تسجيل الدخول وأعد تحميل الصفحة."
+  },
+  "noPageData": {
+    "message": "لم يوفّر إنستغرام بيانات لهذه الصفحة."
+  },
+  "noWebData": {
+    "message": "لم يوفّر إصدار الويب من إنستغرام بيانات لهذه الصفحة."
+  },
+  "noPostFiles": {
+    "message": "لم يوفّر إنستغرام ملفات المنشور."
+  },
+  "noProfile": {
+    "message": "لم يوفّر إنستغرام الملف الشخصي."
+  },
+  "privateProfile": {
+    "message": "منشورات الملف الخاص غير متاحة لك."
+  },
+  "changedPostList": {
+    "message": "غيّر إنستغرام تنسيق قائمة المنشورات."
+  },
+  "noNextPage": {
+    "message": "لم يوفّر إنستغرام الصفحة التالية للملف."
+  },
+  "postWithoutId": {
+    "message": "أعاد إنستغرام منشورًا بلا معرّف."
+  },
+  "repeatedPage": {
+    "message": "كرّر إنستغرام صفحة من الملف. حاول لاحقًا."
+  },
+  "postNotDetermined": {
+    "message": "تعذّر تحديد المنشور."
+  },
+  "gridMissing": {
+    "message": "لا توجد في صفحة الملف شبكة منشورات متاحة."
+  },
+  "profileChanged": {
+    "message": "تغيّر الملف أثناء قراءة المنشورات."
+  },
+  "postAddress": {
+    "message": "تعذّر تحديد عنوان المنشور."
+  },
+  "secondTabRead": {
+    "message": "تعذّرت قراءة تبويب الملف الثاني."
+  },
+  "serverTimeout": {
+    "message": "استغرق الخادم وقتًا طويلًا للرد."
+  },
+  "connectionLost": {
+    "message": "انقطع الاتصال بالخادم."
+  },
+  "serverError": {
+    "message": "أعاد الخادم الخطأ $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  }
+}

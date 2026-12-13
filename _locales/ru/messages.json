@@ -1,0 +1,612 @@
+{
+  "extName": {
+    "message": "Instagram Mass Downloader"
+  },
+  "extDesc": {
+    "message": "Скачивает фото и видео из доступных публикаций Instagram: одна публикация, последние, топ по лайкам, весь профиль."
+  },
+  "panelSubtitle": {
+    "message": "Массовое скачивание"
+  },
+  "closePanel": {
+    "message": "Закрыть панель"
+  },
+  "openProfile": {
+    "message": "Откройте профиль Instagram для массовой загрузки."
+  },
+  "statsLabel": {
+    "message": "Статистика профиля"
+  },
+  "postsInProfile": {
+    "message": "Постов в профиле"
+  },
+  "photo": {
+    "message": "Фото"
+  },
+  "video": {
+    "message": "Видео"
+  },
+  "countAll": {
+    "message": "Посчитать все файлы"
+  },
+  "countAgain": {
+    "message": "Пересчитать"
+  },
+  "modeLabel": {
+    "message": "Как отбирать"
+  },
+  "modeRecent": {
+    "message": "Последние"
+  },
+  "modeLikes": {
+    "message": "Топ по лайкам во всём профиле"
+  },
+  "modeRecentLikes": {
+    "message": "Топ по лайкам среди последних"
+  },
+  "downloadAll": {
+    "message": "Скачать весь профиль"
+  },
+  "limitLabel": {
+    "message": "Сколько постов скачать"
+  },
+  "windowLabel": {
+    "message": "Среди последних постов"
+  },
+  "presetsLabel": {
+    "message": "Быстрый выбор количества постов"
+  },
+  "nPosts": {
+    "message": "$COUNT$ постов",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "whatDownload": {
+    "message": "Что скачать"
+  },
+  "typeBoth": {
+    "message": "Фото + видео"
+  },
+  "firstPhoto": {
+    "message": "Только первое фото из карусели"
+  },
+  "firstVideo": {
+    "message": "Только первое видео из карусели"
+  },
+  "firstBoth": {
+    "message": "Один файл из карусели · фото в приоритете"
+  },
+  "whereSave": {
+    "message": "Куда сохранить"
+  },
+  "separateFolder": {
+    "message": "Отдельная папка"
+  },
+  "zipArchive": {
+    "message": "Один ZIP-архив"
+  },
+  "more": {
+    "message": "Дополнительно"
+  },
+  "exactDates": {
+    "message": "Проверить даты во всём профиле"
+  },
+  "latestPhoto": {
+    "message": "↓ Скачать последнее фото"
+  },
+  "latestVideo": {
+    "message": "↓ Скачать последнее видео"
+  },
+  "latestPost": {
+    "message": "↓ Скачать из последнего поста"
+  },
+  "submitSelection": {
+    "message": "Скачать подборку"
+  },
+  "stop": {
+    "message": "Остановить"
+  },
+  "cancel": {
+    "message": "Отменить"
+  },
+  "progressLabel": {
+    "message": "Ход загрузки"
+  },
+  "retryChecked": {
+    "message": "Скачать проверенное"
+  },
+  "loading": {
+    "message": "Загрузка из Instagram"
+  },
+  "limitError": {
+    "message": "Число скачиваемых постов должно быть не больше числа последних постов для отбора."
+  },
+  "retryDownload": {
+    "message": "Повторить загрузку"
+  },
+  "modeLikesAll": {
+    "message": "Сравним лайки всех доступных публикаций профиля."
+  },
+  "modeLikesExact": {
+    "message": "Проверим даты во всём профиле, затем сравним лайки среди указанного числа последних постов."
+  },
+  "modeLikesWindow": {
+    "message": "Из последних $COUNT$ постов выберем до $LIMIT$ с наибольшим числом лайков.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "modeLikesShort": {
+    "message": "Сравним лайки среди указанного числа последних постов."
+  },
+  "modeAll": {
+    "message": "Скачаем все доступные файлы профиля. Количество указывать не нужно."
+  },
+  "modeExact": {
+    "message": "Проверим даты всех постов, даже если сетка переупорядочена."
+  },
+  "modeFast": {
+    "message": "Быстрый режим. Остановимся, когда найдём достаточно свежих постов с выбранными файлами."
+  },
+  "submitPhotos": {
+    "message": "Скачать до $COUNT$ фото",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "submitPosts": {
+    "message": "Скачать из $COUNT$ постов",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsNote": {
+    "message": "Фото и видео считаются по содержимому постов."
+  },
+  "statsFull": {
+    "message": "По всем доступным постам, включая кадры каруселей."
+  },
+  "statsScope": {
+    "message": "В пределах отбора: $COUNT$ постов.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsSeen": {
+    "message": "В просмотренных постах ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "stopDownload": {
+    "message": "Остановить скачивание"
+  },
+  "stopFound": {
+    "message": "Остановиться на найденных"
+  },
+  "finishCount": {
+    "message": "Завершить подсчёт"
+  },
+  "downloadFound": {
+    "message": "Скачать найденное"
+  },
+  "stoppingGrid": {
+    "message": "Останавливаю просмотр сетки. Дальше проверю найденные посты ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "savingCount": {
+    "message": "Сохраняю подсчёт по проверенным постам…"
+  },
+  "preparingDownload": {
+    "message": "Готовлю скачивание из проверенных постов…"
+  },
+  "closingZip": {
+    "message": "Закрываю ZIP с уже добавленными файлами…"
+  },
+  "stoppingQueue": {
+    "message": "Останавливаю очередь. Запущенные загрузки остаются в Chrome."
+  },
+  "cancelling": {
+    "message": "Отменяю…"
+  },
+  "readingGrid": {
+    "message": "Читаю сетку профиля…"
+  },
+  "checkedPhotos": {
+    "message": "Проверено: $CHECKED$. Фото: $PHOTOS$.",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      },
+      "photos": {
+        "content": "$2"
+      }
+    }
+  },
+  "gridFound": {
+    "message": "В сетке профиля найдено постов: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedCount": {
+    "message": "Проверено постов: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedOf": {
+    "message": "Проверено постов: $COUNT$ из $TOTAL$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "photosCount": {
+    "message": "Фото: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "videosCount": {
+    "message": "Видео: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filteredFiles": {
+    "message": "По фильтру найдено файлов: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshAfterReload": {
+    "message": "Обновите страницу после перезагрузки расширения."
+  },
+  "savedOf": {
+    "message": "Сохранено $SAVED$ из $TOTAL$",
+    "placeholders": {
+      "saved": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "zipAborted": {
+    "message": "Сборка ZIP-архива прервалась."
+  },
+  "zipProgress": {
+    "message": "Собираю ZIP. Добавлено файлов: $ZIPPED$ из $TOTAL$.",
+    "placeholders": {
+      "zipped": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "summaryStopped": {
+    "message": "Остановлено. Сохранено файлов: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summarySaved": {
+    "message": "Сохранено файлов: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryZip": {
+    "message": "Файлы собраны в один ZIP-архив."
+  },
+  "summaryChrome": {
+    "message": "Ещё в Chrome: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryFailed": {
+    "message": "Не удалось сохранить: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMisplaced": {
+    "message": "Chrome сохранил в другой папке: $COUNT$. Проверьте путь в списке загрузок.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryUnread": {
+    "message": "Не удалось прочитать публикаций: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingLikes": {
+    "message": "Без счётчика лайков: $COUNT$. Эти посты идут после остальных.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingDates": {
+    "message": "Без даты публикации: $COUNT$. Эти посты идут после остальных.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryDatesOrder": {
+    "message": "Даты в сетке идут не по порядку. Отбор сделан по проверенным постам."
+  },
+  "summaryReels": {
+    "message": "Не удалось прочитать отдельную вкладку Reels."
+  },
+  "summaryChecked": {
+    "message": "Подборка из проверенных постов ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "preparedFiles": {
+    "message": "Подготовлено файлов: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadStopped": {
+    "message": "Загрузка остановлена."
+  },
+  "readingProfile": {
+    "message": "Читаю профиль…"
+  },
+  "countInterrupted": {
+    "message": "Подсчёт прерван. $PROBLEM$ Проверено постов: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "countPartial": {
+    "message": "Подсчёт завершён по проверенным постам ($CHECKED$).",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsUpdated": {
+    "message": "Статистика профиля обновлена."
+  },
+  "statsLimited": {
+    "message": "Статистика по доступным данным. Instagram предоставил не все публикации или файлы."
+  },
+  "readyToDownload": {
+    "message": "Готово к скачиванию: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkInterrupted": {
+    "message": "Проверка прервана. $PROBLEM$ Проверено постов: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMediaType": {
+    "message": "В проверенных постах нет файлов выбранного типа."
+  },
+  "noPostsType": {
+    "message": "В профиле нет доступных публикаций выбранного типа."
+  },
+  "countStopped": {
+    "message": "Подсчёт остановлен."
+  },
+  "instagramSlow": {
+    "message": "Instagram долго не отвечает. Попробуйте ещё раз."
+  },
+  "instagramNoData": {
+    "message": "Не удалось получить данные Instagram. Проверьте соединение и обновите страницу."
+  },
+  "fileNotDetermined": {
+    "message": "Не удалось определить файл. Откройте нужный кадр и попробуйте ещё раз."
+  },
+  "saveFailed": {
+    "message": "Chrome не смог сохранить файл."
+  },
+  "savedOtherFolder": {
+    "message": "Файл сохранён. Chrome выбрал другую папку."
+  },
+  "photoSaved": {
+    "message": "Фото сохранено"
+  },
+  "videoSaved": {
+    "message": "Видео сохранено"
+  },
+  "postFirst": {
+    "message": "Скачать первый файл публикации"
+  },
+  "postOpen": {
+    "message": "Скачать открытое фото или видео"
+  },
+  "openLoader": {
+    "message": "Открыть загрузчик профиля"
+  },
+  "fromProfile": {
+    "message": "↓ Скачать из профиля"
+  },
+  "tabRefresh": {
+    "message": "Обновите вкладку Instagram и нажмите на значок ещё раз"
+  },
+  "invalidTarget": {
+    "message": "Недопустимый адрес или имя файла."
+  },
+  "secondTab": {
+    "message": "Не удалось открыть вторую вкладку профиля."
+  },
+  "zipPath": {
+    "message": "Не удалось определить путь ZIP-архива."
+  },
+  "zipStart": {
+    "message": "Не удалось запустить сборку ZIP."
+  },
+  "zipInactive": {
+    "message": "Загрузка ZIP больше не активна."
+  },
+  "zipInvalid": {
+    "message": "Недопустимый адрес ZIP-архива."
+  },
+  "zipSaveFailed": {
+    "message": "Chrome не смог сохранить ZIP-архив."
+  },
+  "fileServerBusy": {
+    "message": "Сервер файлов временно недоступен."
+  },
+  "zipNoSpace": {
+    "message": "Не хватает места для сборки ZIP-архива."
+  },
+  "zipFailed": {
+    "message": "Не удалось собрать или сохранить ZIP-архив."
+  },
+  "rateLimited": {
+    "message": "Instagram временно ограничил запросы. Попробуйте позже."
+  },
+  "signIn": {
+    "message": "Войдите в Instagram и убедитесь, что публикации вам доступны."
+  },
+  "instagramError": {
+    "message": "Instagram вернул ошибку $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "noLoginData": {
+    "message": "Instagram не вернул данные. Проверьте вход в аккаунт и обновите страницу."
+  },
+  "noPageData": {
+    "message": "Instagram не предоставил данные этой страницы."
+  },
+  "noWebData": {
+    "message": "Веб-версия Instagram не предоставила данные для этой страницы."
+  },
+  "noPostFiles": {
+    "message": "Instagram не предоставил файлы публикации."
+  },
+  "noProfile": {
+    "message": "Instagram не предоставил профиль."
+  },
+  "privateProfile": {
+    "message": "Публикации закрытого профиля вам недоступны."
+  },
+  "changedPostList": {
+    "message": "Instagram изменил формат списка публикаций."
+  },
+  "noNextPage": {
+    "message": "Instagram не предоставил следующую страницу профиля."
+  },
+  "postWithoutId": {
+    "message": "Instagram вернул публикацию без идентификатора."
+  },
+  "repeatedPage": {
+    "message": "Instagram повторил страницу профиля. Попробуйте ещё раз позже."
+  },
+  "postNotDetermined": {
+    "message": "Не удалось определить публикацию."
+  },
+  "gridMissing": {
+    "message": "На странице профиля нет доступной сетки публикаций."
+  },
+  "profileChanged": {
+    "message": "Профиль сменился во время чтения публикаций."
+  },
+  "postAddress": {
+    "message": "Не удалось определить адрес публикации."
+  },
+  "secondTabRead": {
+    "message": "Не удалось прочитать вторую вкладку профиля."
+  },
+  "serverTimeout": {
+    "message": "Сервер долго не отвечал."
+  },
+  "connectionLost": {
+    "message": "Прервалось соединение с сервером."
+  },
+  "serverError": {
+    "message": "Сервер вернул ошибку $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  }
+}

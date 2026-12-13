@@ -1,0 +1,223 @@
+.igdl-panel,
+.igdl-toast,
+.igdl-profile-button,
+.igdl-download {
+  --igdl-paper: #1f1f29;
+  --igdl-ink: #eceaf5;
+  --igdl-muted: #9a97ad;
+  --igdl-edge: #2e2e3c;
+  --igdl-edge-strong: #3a3a4c;
+  --igdl-accent: #7c5cff;
+  --igdl-accent-hover: #6d4ce8;
+  --igdl-accent-ink: #a99bff;
+  --igdl-soft: #2b2b38;
+  --igdl-deep: #17171f;
+  --igdl-tint: #23232e;
+  color-scheme: dark;
+  font: 14px/1.4 system-ui, sans-serif;
+}
+
+.igdl-panel [hidden], .igdl-panel[hidden] { display: none !important; }
+.igdl-panel *, .igdl-panel { box-sizing: border-box; }
+
+/* Instagram sets its own color directly on label/legend/summary, which beats
+   the inherited panel color. Set readable colors explicitly. */
+.igdl-panel label,
+.igdl-panel legend,
+.igdl-panel summary,
+.igdl-panel fieldset,
+.igdl-panel .igdl-check span,
+.igdl-panel .igdl-field,
+.igdl-panel .igdl-metrics dd {
+  color: var(--igdl-ink) !important;
+}
+.igdl-panel .igdl-metrics dt { color: var(--igdl-muted); }
+.igdl-panel option { color: var(--igdl-ink); background: var(--igdl-deep); }
+
+.igdl-panel {
+  position: fixed;
+  z-index: 2147483646;
+  inset: 20px 20px auto auto;
+  width: min(394px, calc(100vw - 32px));
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  padding: 21px;
+  color: var(--igdl-ink) !important;
+  background: var(--igdl-paper);
+  border: 1px solid var(--igdl-edge);
+  border-radius: 18px;
+  box-shadow: 0 24px 64px #000000a8, 0 2px 6px #00000066;
+}
+
+.igdl-panel .igdl-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.igdl-panel #igdl-title {
+  margin: 0;
+  font: 750 25px/1.1 system-ui, sans-serif;
+  letter-spacing: -.05em;
+  color: var(--igdl-ink);
+}
+
+.igdl-panel [data-profile] {
+  margin: 3px 0 0;
+  color: var(--igdl-muted);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.igdl-panel .igdl-brand {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+  background: linear-gradient(160deg, #8b6dff, #6a45f0);
+  color: #fff;
+  box-shadow: inset 0 0 0 1px #ffffff1f;
+}
+
+.igdl-panel .igdl-brand svg { display: block; }
+
+.igdl-panel button, button.igdl-profile-button, button.igdl-download {
+  appearance: none;
+  cursor: pointer;
+  margin: 0;
+  font: 14px/1.4 system-ui, sans-serif;
+  font-weight: 650;
+}
+
+.igdl-panel button:disabled, button.igdl-download:disabled { opacity: .55; cursor: wait; }
+.igdl-panel :focus-visible, .igdl-download:focus-visible, .igdl-profile-button:focus-visible,
+.igdl-panel .igdl-segments input:focus-visible + span {
+  outline: 2px solid #8f7bff;
+  outline-offset: 3px;
+}
+
+.igdl-panel .igdl-close {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--igdl-muted);
+  background: transparent;
+  line-height: 1;
+}
+
+.igdl-panel .igdl-close svg { display: block; }
+.igdl-panel .igdl-close:hover { background: var(--igdl-soft); }
+.igdl-panel:focus, .igdl-panel:focus-visible { outline: none; }
+.igdl-panel .igdl-stats { margin-bottom: 14px; padding: 10px 11px; background: var(--igdl-tint); border: 1px solid var(--igdl-edge); border-radius: 12px; }
+.igdl-panel .igdl-metrics { display: grid; grid-template-columns: 1.35fr 1fr 1fr; margin: 0; }
+.igdl-panel .igdl-metrics div { min-width: 0; padding: 0 8px; border-left: 1px solid var(--igdl-edge-strong); }
+.igdl-panel .igdl-metrics div:first-child { padding-left: 0; border-left: 0; }
+.igdl-panel .igdl-metrics dt { color: var(--igdl-muted); font-size: 11px; line-height: 1.2; }
+.igdl-panel .igdl-metrics dd { margin: 3px 0 0; font-size: 21px; font-weight: 720; line-height: 1.1; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.igdl-panel .igdl-stats-footer { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 8px; margin-top: 8px; }
+.igdl-panel .igdl-stats-footer .igdl-hint { font-size: 11px; }
+.igdl-panel .igdl-text-button { padding: 0; border: 0; background: transparent; color: var(--igdl-accent-ink); font-size: 12px; text-align: left; }
+.igdl-panel .igdl-text-button:hover:not(:disabled) { text-decoration: underline; }
+.igdl-panel .igdl-form { display: grid; gap: 11px; }
+.igdl-panel fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.igdl-panel legend { padding: 0; margin-bottom: 6px; font-size: 12px; font-weight: 700; }
+.igdl-panel .igdl-segments { display: grid; grid-template-columns: .8fr .8fr 1.4fr; gap: 3px; padding: 3px; background: var(--igdl-deep); border: 1px solid var(--igdl-edge); border-radius: 11px; }
+.igdl-panel .igdl-segments label { position: relative; text-align: center; }
+.igdl-panel .igdl-segments input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.igdl-panel .igdl-segments span { display: block; padding: 8px 3px; border: 1px solid transparent; border-radius: 8px; color: var(--igdl-muted); font-weight: 600; cursor: pointer; }
+.igdl-panel .igdl-segments input:checked + span { background: var(--igdl-soft); border-color: var(--igdl-edge-strong); color: var(--igdl-ink); }
+.igdl-panel .igdl-segments input:disabled + span { cursor: default; opacity: .65; }
+.igdl-panel .igdl-options { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; align-items: end; }
+.igdl-panel .igdl-options.igdl-off { opacity: .4; }
+.igdl-panel .igdl-all { padding: 10px; background: var(--igdl-tint); border: 1px solid var(--igdl-edge); border-radius: 9px; font-weight: 650; }
+.igdl-panel .igdl-all:has(input:checked) { border-color: var(--igdl-accent); background: #7c5cff26; }
+.igdl-panel .igdl-field { display: grid; gap: 6px; font-size: 12px; font-weight: 700; }
+.igdl-panel .igdl-presets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+.igdl-panel .igdl-presets button { min-width: 0; height: 37px; padding: 0 2px; border: 1px solid var(--igdl-edge-strong); border-radius: 8px; color: var(--igdl-ink); background: transparent; }
+.igdl-panel .igdl-presets button[aria-pressed="true"] { color: #c9b6ff; border-color: var(--igdl-accent); background: #7c5cff26; }
+.igdl-panel .igdl-presets button:hover:not(:disabled) { background: var(--igdl-soft); }
+.igdl-panel .igdl-more { color: var(--igdl-muted); font-size: 12px; }
+.igdl-panel .igdl-more summary { cursor: pointer; }
+.igdl-panel .igdl-more[open] > :not(summary) { margin-top: 8px; }
+
+.igdl-panel .igdl-field input, .igdl-panel select {
+  width: 100%;
+  height: 37px;
+  margin: 0;
+  padding: 0 9px;
+  font: 500 13px/1.2 system-ui, sans-serif;
+  background: var(--igdl-deep);
+  color: var(--igdl-ink);
+  border: 1px solid var(--igdl-edge-strong);
+  border-radius: 8px;
+}
+
+.igdl-panel .igdl-field input:disabled, .igdl-panel select:disabled { opacity: .6; }
+.igdl-panel .igdl-check { display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; }
+.igdl-panel .igdl-check input { width: 15px; height: 15px; margin: 0; flex: 0 0 auto; accent-color: var(--igdl-accent); }
+.igdl-panel .igdl-save-options { display: flex; flex-wrap: wrap; gap: 7px 15px; }
+.igdl-panel .igdl-first { padding: 10px; background: var(--igdl-tint); border: 1px solid var(--igdl-edge); border-radius: 9px; }
+.igdl-panel .igdl-actions { display: flex; align-items: center; gap: 9px; }
+.igdl-panel .igdl-actions [data-stop] { flex: 1; }
+.igdl-panel .igdl-primary, .igdl-panel .igdl-secondary { min-height: 38px; padding: 8px 11px; border: 1px solid var(--igdl-edge-strong); border-radius: 9px; }
+.igdl-panel .igdl-primary { flex: 1; background: var(--igdl-accent); color: #fff; border-color: var(--igdl-accent); }
+.igdl-panel .igdl-primary:hover:not(:disabled) { background: var(--igdl-accent-hover); }
+.igdl-panel .igdl-secondary { background: transparent; color: var(--igdl-ink); }
+.igdl-panel .igdl-secondary:hover:not(:disabled) { background: var(--igdl-soft); }
+.igdl-panel .igdl-hint, .igdl-panel .igdl-context, .igdl-panel .igdl-status { color: var(--igdl-muted); margin: 0; font-size: 13px; }
+.igdl-panel .igdl-status { margin-top: 12px; font-variant-numeric: tabular-nums; }
+.igdl-panel .igdl-retry { width: 100%; margin-top: 8px; }
+.igdl-panel .igdl-progress { display: block; width: 100%; height: 7px; margin-top: 13px; accent-color: var(--igdl-accent); }
+
+button.igdl-profile-button, button.igdl-download {
+  position: relative;
+  z-index: 2;
+  display: inline-grid;
+  place-items: center;
+  background: var(--igdl-tint);
+  color: var(--igdl-ink);
+  border: 1px solid var(--igdl-edge-strong);
+}
+
+button.igdl-profile-button { align-self: start; justify-self: start; width: max-content; margin: 8px 12px; padding: 6px 12px; border-radius: 8px; }
+button.igdl-download { width: 34px; height: 34px; padding: 0; border-radius: 10px; font-size: 21px; line-height: 1; }
+button.igdl-profile-button:hover, button.igdl-download:hover { background: var(--igdl-soft); border-color: var(--igdl-accent); }
+.igdl-grid-anchor { position: relative; }
+button.igdl-grid-button { position: absolute; top: 8px; right: 8px; box-shadow: 0 2px 8px #00000059; }
+button.igdl-post-button { margin: 3px 7px; align-self: flex-start; }
+
+.igdl-toast {
+  position: fixed;
+  z-index: 2147483647;
+  bottom: 20px;
+  right: 20px;
+  max-width: min(375px, calc(100vw - 32px));
+  padding: 10px 15px;
+  color: var(--igdl-ink);
+  background: var(--igdl-tint);
+  border: 1px solid var(--igdl-edge-strong);
+  border-radius: 10px;
+  box-shadow: 0 6px 24px #00000073;
+}
+
+.igdl-panel .igdl-error, .igdl-toast.igdl-error { color: #ff8a8a; }
+
+.igdl-panel[dir="rtl"] { inset: 20px auto auto 20px; }
+.igdl-panel[lang="ar"] #igdl-title, .igdl-panel[lang^="zh"] #igdl-title { letter-spacing: normal; }
+.igdl-panel[dir="rtl"] .igdl-metrics div { border-left: 0; border-right: 1px solid var(--igdl-edge-strong); padding: 0 8px; }
+.igdl-panel[dir="rtl"] .igdl-metrics div:first-child { padding-right: 0; border-right: 0; }
+.igdl-panel[dir="rtl"] .igdl-text-button { text-align: right; }
+.igdl-toast[dir="rtl"] { right: auto; left: 20px; }
+
+@media (max-width: 460px) {
+  .igdl-panel { inset: 12px 12px auto auto; width: calc(100vw - 24px); max-height: calc(100dvh - 24px); padding: 16px; }
+  .igdl-panel[dir="rtl"] { inset: 12px auto auto 12px; }
+  .igdl-toast[dir="rtl"] { right: auto; left: 12px; }
+}

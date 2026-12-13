@@ -1,0 +1,612 @@
+{
+  "extName": {
+    "message": "Instagram Mass Downloader"
+  },
+  "extDesc": {
+    "message": "Lädt Fotos und Videos aus verfügbaren Instagram-Beiträgen herunter: ein einzelner Beitrag, die neuesten, Top nach Likes, das ganze Profil."
+  },
+  "panelSubtitle": {
+    "message": "Massen-Download"
+  },
+  "closePanel": {
+    "message": "Panel schließen"
+  },
+  "openProfile": {
+    "message": "Öffne ein Instagram-Profil für den Massen-Download."
+  },
+  "statsLabel": {
+    "message": "Profilstatistik"
+  },
+  "postsInProfile": {
+    "message": "Beiträge im Profil"
+  },
+  "photo": {
+    "message": "Fotos"
+  },
+  "video": {
+    "message": "Videos"
+  },
+  "countAll": {
+    "message": "Alle Dateien zählen"
+  },
+  "countAgain": {
+    "message": "Neu zählen"
+  },
+  "modeLabel": {
+    "message": "Auswahl"
+  },
+  "modeRecent": {
+    "message": "Neueste"
+  },
+  "modeLikes": {
+    "message": "Top nach Likes im ganzen Profil"
+  },
+  "modeRecentLikes": {
+    "message": "Top nach Likes unter den neuesten"
+  },
+  "downloadAll": {
+    "message": "Ganzes Profil herunterladen"
+  },
+  "limitLabel": {
+    "message": "Wie viele Beiträge herunterladen"
+  },
+  "windowLabel": {
+    "message": "Unter den neuesten Beiträgen"
+  },
+  "presetsLabel": {
+    "message": "Schnellauswahl der Beitragsanzahl"
+  },
+  "nPosts": {
+    "message": "$COUNT$ Beiträge",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "whatDownload": {
+    "message": "Was herunterladen"
+  },
+  "typeBoth": {
+    "message": "Fotos + Videos"
+  },
+  "firstPhoto": {
+    "message": "Nur das erste Foto des Karussells"
+  },
+  "firstVideo": {
+    "message": "Nur das erste Video des Karussells"
+  },
+  "firstBoth": {
+    "message": "Eine Datei aus dem Karussell · Fotos bevorzugt"
+  },
+  "whereSave": {
+    "message": "Wohin speichern"
+  },
+  "separateFolder": {
+    "message": "Eigener Ordner"
+  },
+  "zipArchive": {
+    "message": "Ein ZIP-Archiv"
+  },
+  "more": {
+    "message": "Mehr Optionen"
+  },
+  "exactDates": {
+    "message": "Daten im ganzen Profil prüfen"
+  },
+  "latestPhoto": {
+    "message": "↓ Neuestes Foto herunterladen"
+  },
+  "latestVideo": {
+    "message": "↓ Neuestes Video herunterladen"
+  },
+  "latestPost": {
+    "message": "↓ Aus dem neuesten Beitrag herunterladen"
+  },
+  "submitSelection": {
+    "message": "Auswahl herunterladen"
+  },
+  "stop": {
+    "message": "Stoppen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "progressLabel": {
+    "message": "Download-Fortschritt"
+  },
+  "retryChecked": {
+    "message": "Geprüfte herunterladen"
+  },
+  "loading": {
+    "message": "Wird aus Instagram geladen"
+  },
+  "limitError": {
+    "message": "Die Anzahl der herunterzuladenden Beiträge darf die Anzahl der neuesten Beiträge für die Auswahl nicht überschreiten."
+  },
+  "retryDownload": {
+    "message": "Download wiederholen"
+  },
+  "modeLikesAll": {
+    "message": "Wir vergleichen die Likes aller verfügbaren Beiträge des Profils."
+  },
+  "modeLikesExact": {
+    "message": "Wir prüfen die Daten im ganzen Profil und vergleichen dann die Likes unter der angegebenen Anzahl neuester Beiträge."
+  },
+  "modeLikesWindow": {
+    "message": "Aus den neuesten $COUNT$ Beiträgen wählen wir bis zu $LIMIT$ mit den meisten Likes.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "modeLikesShort": {
+    "message": "Wir vergleichen die Likes unter der angegebenen Anzahl neuester Beiträge."
+  },
+  "modeAll": {
+    "message": "Wir laden alle verfügbaren Dateien des Profils herunter. Eine Anzahl ist nicht nötig."
+  },
+  "modeExact": {
+    "message": "Wir prüfen die Daten aller Beiträge, auch wenn das Raster neu sortiert ist."
+  },
+  "modeFast": {
+    "message": "Schnellmodus. Wir stoppen, sobald genug aktuelle Beiträge mit den gewählten Dateien gefunden sind."
+  },
+  "submitPhotos": {
+    "message": "Bis zu $COUNT$ Fotos herunterladen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "submitPosts": {
+    "message": "Aus $COUNT$ Beiträgen herunterladen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsNote": {
+    "message": "Fotos und Videos werden anhand des Beitragsinhalts gezählt."
+  },
+  "statsFull": {
+    "message": "Über alle verfügbaren Beiträge, einschließlich Karussellbilder."
+  },
+  "statsScope": {
+    "message": "Im Rahmen der Auswahl: $COUNT$ Beiträge.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsSeen": {
+    "message": "In den angesehenen Beiträgen ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "stopDownload": {
+    "message": "Download stoppen"
+  },
+  "stopFound": {
+    "message": "Bei den gefundenen stoppen"
+  },
+  "finishCount": {
+    "message": "Zählen beenden"
+  },
+  "downloadFound": {
+    "message": "Gefundene herunterladen"
+  },
+  "stoppingGrid": {
+    "message": "Rasterscan wird gestoppt. Danach prüfe ich die gefundenen Beiträge ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "savingCount": {
+    "message": "Zählung der geprüften Beiträge wird gespeichert…"
+  },
+  "preparingDownload": {
+    "message": "Download aus geprüften Beiträgen wird vorbereitet…"
+  },
+  "closingZip": {
+    "message": "ZIP mit bereits hinzugefügten Dateien wird geschlossen…"
+  },
+  "stoppingQueue": {
+    "message": "Warteschlange wird gestoppt. Bereits gestartete Downloads bleiben in Chrome."
+  },
+  "cancelling": {
+    "message": "Wird abgebrochen…"
+  },
+  "readingGrid": {
+    "message": "Profilraster wird gelesen…"
+  },
+  "checkedPhotos": {
+    "message": "Geprüft: $CHECKED$. Fotos: $PHOTOS$.",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      },
+      "photos": {
+        "content": "$2"
+      }
+    }
+  },
+  "gridFound": {
+    "message": "Beiträge im Profilraster gefunden: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedCount": {
+    "message": "Geprüfte Beiträge: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedOf": {
+    "message": "Geprüfte Beiträge: $COUNT$ von $TOTAL$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "photosCount": {
+    "message": "Fotos: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "videosCount": {
+    "message": "Videos: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filteredFiles": {
+    "message": "Dateien nach Filter: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshAfterReload": {
+    "message": "Lade die Seite nach dem Neuladen der Erweiterung neu."
+  },
+  "savedOf": {
+    "message": "$SAVED$ von $TOTAL$ gespeichert",
+    "placeholders": {
+      "saved": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "zipAborted": {
+    "message": "Die ZIP-Erstellung wurde unterbrochen."
+  },
+  "zipProgress": {
+    "message": "ZIP wird erstellt. Hinzugefügte Dateien: $ZIPPED$ von $TOTAL$.",
+    "placeholders": {
+      "zipped": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "summaryStopped": {
+    "message": "Gestoppt. Gespeicherte Dateien: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summarySaved": {
+    "message": "Gespeicherte Dateien: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryZip": {
+    "message": "Dateien sind in einem ZIP-Archiv gebündelt."
+  },
+  "summaryChrome": {
+    "message": "Noch in Chrome: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryFailed": {
+    "message": "Konnten nicht gespeichert werden: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMisplaced": {
+    "message": "Chrome hat in einen anderen Ordner gespeichert: $COUNT$. Prüfe den Pfad in der Download-Liste.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryUnread": {
+    "message": "Beiträge konnten nicht gelesen werden: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingLikes": {
+    "message": "Ohne Like-Zähler: $COUNT$. Diese Beiträge folgen nach den anderen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingDates": {
+    "message": "Ohne Veröffentlichungsdatum: $COUNT$. Diese Beiträge folgen nach den anderen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryDatesOrder": {
+    "message": "Die Daten im Raster sind nicht der Reihe nach. Die Auswahl basiert auf geprüften Beiträgen."
+  },
+  "summaryReels": {
+    "message": "Der separate Reels-Tab konnte nicht gelesen werden."
+  },
+  "summaryChecked": {
+    "message": "Auswahl aus geprüften Beiträgen ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "preparedFiles": {
+    "message": "Vorbereitete Dateien: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadStopped": {
+    "message": "Download gestoppt."
+  },
+  "readingProfile": {
+    "message": "Profil wird gelesen…"
+  },
+  "countInterrupted": {
+    "message": "Zählung unterbrochen. $PROBLEM$ Geprüfte Beiträge: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "countPartial": {
+    "message": "Zählung anhand geprüfter Beiträge abgeschlossen ($CHECKED$).",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsUpdated": {
+    "message": "Profilstatistik aktualisiert."
+  },
+  "statsLimited": {
+    "message": "Statistik nach verfügbaren Daten. Instagram hat nicht alle Beiträge oder Dateien bereitgestellt."
+  },
+  "readyToDownload": {
+    "message": "Bereit zum Download: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkInterrupted": {
+    "message": "Prüfung unterbrochen. $PROBLEM$ Geprüfte Beiträge: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMediaType": {
+    "message": "In den geprüften Beiträgen gibt es keine Dateien des gewählten Typs."
+  },
+  "noPostsType": {
+    "message": "Im Profil gibt es keine verfügbaren Beiträge des gewählten Typs."
+  },
+  "countStopped": {
+    "message": "Zählung gestoppt."
+  },
+  "instagramSlow": {
+    "message": "Instagram antwortet langsam. Versuche es erneut."
+  },
+  "instagramNoData": {
+    "message": "Instagram-Daten konnten nicht abgerufen werden. Prüfe die Verbindung und lade die Seite neu."
+  },
+  "fileNotDetermined": {
+    "message": "Die Datei konnte nicht bestimmt werden. Öffne das gewünschte Bild und versuche es erneut."
+  },
+  "saveFailed": {
+    "message": "Chrome konnte die Datei nicht speichern."
+  },
+  "savedOtherFolder": {
+    "message": "Datei gespeichert. Chrome hat einen anderen Ordner gewählt."
+  },
+  "photoSaved": {
+    "message": "Foto gespeichert"
+  },
+  "videoSaved": {
+    "message": "Video gespeichert"
+  },
+  "postFirst": {
+    "message": "Erste Datei des Beitrags herunterladen"
+  },
+  "postOpen": {
+    "message": "Geöffnetes Foto oder Video herunterladen"
+  },
+  "openLoader": {
+    "message": "Profil-Downloader öffnen"
+  },
+  "fromProfile": {
+    "message": "↓ Aus dem Profil herunterladen"
+  },
+  "tabRefresh": {
+    "message": "Lade den Instagram-Tab neu und klicke erneut auf das Symbol"
+  },
+  "invalidTarget": {
+    "message": "Ungültige Adresse oder Dateiname."
+  },
+  "secondTab": {
+    "message": "Der zweite Profil-Tab konnte nicht geöffnet werden."
+  },
+  "zipPath": {
+    "message": "Der ZIP-Pfad konnte nicht bestimmt werden."
+  },
+  "zipStart": {
+    "message": "Die ZIP-Erstellung konnte nicht gestartet werden."
+  },
+  "zipInactive": {
+    "message": "Der ZIP-Download ist nicht mehr aktiv."
+  },
+  "zipInvalid": {
+    "message": "Ungültige ZIP-Adresse."
+  },
+  "zipSaveFailed": {
+    "message": "Chrome konnte das ZIP-Archiv nicht speichern."
+  },
+  "fileServerBusy": {
+    "message": "Der Dateiserver ist vorübergehend nicht erreichbar."
+  },
+  "zipNoSpace": {
+    "message": "Nicht genug Speicherplatz für das ZIP-Archiv."
+  },
+  "zipFailed": {
+    "message": "Das ZIP-Archiv konnte nicht erstellt oder gespeichert werden."
+  },
+  "rateLimited": {
+    "message": "Instagram hat Anfragen vorübergehend begrenzt. Versuche es später erneut."
+  },
+  "signIn": {
+    "message": "Melde dich bei Instagram an und prüfe, ob die Beiträge für dich verfügbar sind."
+  },
+  "instagramError": {
+    "message": "Instagram hat Fehler $STATUS$ zurückgegeben.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "noLoginData": {
+    "message": "Instagram hat keine Daten zurückgegeben. Prüfe die Anmeldung und lade die Seite neu."
+  },
+  "noPageData": {
+    "message": "Instagram hat keine Daten für diese Seite bereitgestellt."
+  },
+  "noWebData": {
+    "message": "Die Instagram-Webversion hat keine Daten für diese Seite bereitgestellt."
+  },
+  "noPostFiles": {
+    "message": "Instagram hat keine Dateien des Beitrags bereitgestellt."
+  },
+  "noProfile": {
+    "message": "Instagram hat kein Profil bereitgestellt."
+  },
+  "privateProfile": {
+    "message": "Beiträge eines privaten Profils sind für dich nicht verfügbar."
+  },
+  "changedPostList": {
+    "message": "Instagram hat das Format der Beitragsliste geändert."
+  },
+  "noNextPage": {
+    "message": "Instagram hat keine nächste Profilseite bereitgestellt."
+  },
+  "postWithoutId": {
+    "message": "Instagram hat einen Beitrag ohne Kennung zurückgegeben."
+  },
+  "repeatedPage": {
+    "message": "Instagram hat eine Profilseite wiederholt. Versuche es später erneut."
+  },
+  "postNotDetermined": {
+    "message": "Der Beitrag konnte nicht bestimmt werden."
+  },
+  "gridMissing": {
+    "message": "Auf der Profilseite gibt es kein verfügbares Beitragsraster."
+  },
+  "profileChanged": {
+    "message": "Das Profil hat sich während des Lesens geändert."
+  },
+  "postAddress": {
+    "message": "Die Beitragsadresse konnte nicht bestimmt werden."
+  },
+  "secondTabRead": {
+    "message": "Der zweite Profil-Tab konnte nicht gelesen werden."
+  },
+  "serverTimeout": {
+    "message": "Der Server hat zu lange nicht geantwortet."
+  },
+  "connectionLost": {
+    "message": "Die Verbindung zum Server wurde unterbrochen."
+  },
+  "serverError": {
+    "message": "Der Server hat Fehler $STATUS$ zurückgegeben.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  }
+}

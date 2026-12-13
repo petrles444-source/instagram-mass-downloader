@@ -1,0 +1,612 @@
+{
+  "extName": {
+    "message": "Instagram Mass Downloader"
+  },
+  "extDesc": {
+    "message": "Downloads photos and videos from available Instagram posts: a single post, the latest, top by likes, the whole profile."
+  },
+  "panelSubtitle": {
+    "message": "Mass download"
+  },
+  "closePanel": {
+    "message": "Close panel"
+  },
+  "openProfile": {
+    "message": "Open an Instagram profile to download in bulk."
+  },
+  "statsLabel": {
+    "message": "Profile statistics"
+  },
+  "postsInProfile": {
+    "message": "Posts in profile"
+  },
+  "photo": {
+    "message": "Photos"
+  },
+  "video": {
+    "message": "Videos"
+  },
+  "countAll": {
+    "message": "Count all files"
+  },
+  "countAgain": {
+    "message": "Recount"
+  },
+  "modeLabel": {
+    "message": "Selection"
+  },
+  "modeRecent": {
+    "message": "Latest"
+  },
+  "modeLikes": {
+    "message": "Top by likes across the whole profile"
+  },
+  "modeRecentLikes": {
+    "message": "Top by likes among the latest"
+  },
+  "downloadAll": {
+    "message": "Download the whole profile"
+  },
+  "limitLabel": {
+    "message": "How many posts to download"
+  },
+  "windowLabel": {
+    "message": "Among the latest posts"
+  },
+  "presetsLabel": {
+    "message": "Quick post count selection"
+  },
+  "nPosts": {
+    "message": "$COUNT$ posts",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "whatDownload": {
+    "message": "What to download"
+  },
+  "typeBoth": {
+    "message": "Photos + videos"
+  },
+  "firstPhoto": {
+    "message": "Only the first photo from the carousel"
+  },
+  "firstVideo": {
+    "message": "Only the first video from the carousel"
+  },
+  "firstBoth": {
+    "message": "One file from the carousel · photos preferred"
+  },
+  "whereSave": {
+    "message": "Where to save"
+  },
+  "separateFolder": {
+    "message": "Separate folder"
+  },
+  "zipArchive": {
+    "message": "Single ZIP archive"
+  },
+  "more": {
+    "message": "More options"
+  },
+  "exactDates": {
+    "message": "Check dates across the whole profile"
+  },
+  "latestPhoto": {
+    "message": "↓ Download the latest photo"
+  },
+  "latestVideo": {
+    "message": "↓ Download the latest video"
+  },
+  "latestPost": {
+    "message": "↓ Download from the latest post"
+  },
+  "submitSelection": {
+    "message": "Download selection"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "progressLabel": {
+    "message": "Download progress"
+  },
+  "retryChecked": {
+    "message": "Download checked"
+  },
+  "loading": {
+    "message": "Loading from Instagram"
+  },
+  "limitError": {
+    "message": "The number of posts to download must not exceed the number of latest posts to select from."
+  },
+  "retryDownload": {
+    "message": "Retry download"
+  },
+  "modeLikesAll": {
+    "message": "We'll compare likes across all available posts in the profile."
+  },
+  "modeLikesExact": {
+    "message": "We'll check dates across the whole profile, then compare likes among the specified number of latest posts."
+  },
+  "modeLikesWindow": {
+    "message": "From the latest $COUNT$ posts we'll pick up to $LIMIT$ with the most likes.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "modeLikesShort": {
+    "message": "We'll compare likes among the specified number of latest posts."
+  },
+  "modeAll": {
+    "message": "We'll download all available files in the profile. No quantity needed."
+  },
+  "modeExact": {
+    "message": "We'll check the dates of all posts, even if the grid is reordered."
+  },
+  "modeFast": {
+    "message": "Quick mode. We stop once we find enough recent posts with the selected files."
+  },
+  "submitPhotos": {
+    "message": "Download up to $COUNT$ photos",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "submitPosts": {
+    "message": "Download from $COUNT$ posts",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsNote": {
+    "message": "Photos and videos are counted from post contents."
+  },
+  "statsFull": {
+    "message": "Across all available posts, including carousel slides."
+  },
+  "statsScope": {
+    "message": "Within the selection: $COUNT$ posts.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsSeen": {
+    "message": "In the posts viewed ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "stopDownload": {
+    "message": "Stop downloading"
+  },
+  "stopFound": {
+    "message": "Stop at what's found"
+  },
+  "finishCount": {
+    "message": "Finish counting"
+  },
+  "downloadFound": {
+    "message": "Download found"
+  },
+  "stoppingGrid": {
+    "message": "Stopping the grid scan. Next I'll check the found posts ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "savingCount": {
+    "message": "Saving the count from checked posts…"
+  },
+  "preparingDownload": {
+    "message": "Preparing download from checked posts…"
+  },
+  "closingZip": {
+    "message": "Closing the ZIP with files already added…"
+  },
+  "stoppingQueue": {
+    "message": "Stopping the queue. Downloads already started stay in Chrome."
+  },
+  "cancelling": {
+    "message": "Cancelling…"
+  },
+  "readingGrid": {
+    "message": "Reading the profile grid…"
+  },
+  "checkedPhotos": {
+    "message": "Checked: $CHECKED$. Photos: $PHOTOS$.",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      },
+      "photos": {
+        "content": "$2"
+      }
+    }
+  },
+  "gridFound": {
+    "message": "Posts found in the profile grid: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedCount": {
+    "message": "Posts checked: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "inspectedOf": {
+    "message": "Posts checked: $COUNT$ of $TOTAL$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "photosCount": {
+    "message": "Photos: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "videosCount": {
+    "message": "Videos: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filteredFiles": {
+    "message": "Files matching the filter: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshAfterReload": {
+    "message": "Refresh the page after reloading the extension."
+  },
+  "savedOf": {
+    "message": "Saved $SAVED$ of $TOTAL$",
+    "placeholders": {
+      "saved": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "zipAborted": {
+    "message": "ZIP archiving was interrupted."
+  },
+  "zipProgress": {
+    "message": "Building ZIP. Files added: $ZIPPED$ of $TOTAL$.",
+    "placeholders": {
+      "zipped": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "summaryStopped": {
+    "message": "Stopped. Files saved: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summarySaved": {
+    "message": "Files saved: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryZip": {
+    "message": "Files are packed into a single ZIP archive."
+  },
+  "summaryChrome": {
+    "message": "Still in Chrome: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryFailed": {
+    "message": "Could not save: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMisplaced": {
+    "message": "Chrome saved to another folder: $COUNT$. Check the path in the downloads list.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryUnread": {
+    "message": "Could not read posts: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingLikes": {
+    "message": "Without a like counter: $COUNT$. These posts come after the others.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMissingDates": {
+    "message": "Without a publish date: $COUNT$. These posts come after the others.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryDatesOrder": {
+    "message": "Dates in the grid are out of order. The selection is based on checked posts."
+  },
+  "summaryReels": {
+    "message": "Could not read the separate Reels tab."
+  },
+  "summaryChecked": {
+    "message": "Selection from checked posts ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "preparedFiles": {
+    "message": "Files prepared: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadStopped": {
+    "message": "Download stopped."
+  },
+  "readingProfile": {
+    "message": "Reading the profile…"
+  },
+  "countInterrupted": {
+    "message": "Counting interrupted. $PROBLEM$ Posts checked: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "countPartial": {
+    "message": "Counting finished using checked posts ($CHECKED$).",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      }
+    }
+  },
+  "statsUpdated": {
+    "message": "Profile statistics updated."
+  },
+  "statsLimited": {
+    "message": "Statistics based on available data. Instagram did not provide all posts or files."
+  },
+  "readyToDownload": {
+    "message": "Ready to download: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkInterrupted": {
+    "message": "Check interrupted. $PROBLEM$ Posts checked: $CHECKED$.",
+    "placeholders": {
+      "problem": {
+        "content": "$1"
+      },
+      "checked": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMediaType": {
+    "message": "The checked posts have no files of the selected type."
+  },
+  "noPostsType": {
+    "message": "The profile has no available posts of the selected type."
+  },
+  "countStopped": {
+    "message": "Counting stopped."
+  },
+  "instagramSlow": {
+    "message": "Instagram is slow to respond. Try again."
+  },
+  "instagramNoData": {
+    "message": "Could not get Instagram data. Check your connection and refresh the page."
+  },
+  "fileNotDetermined": {
+    "message": "Could not identify the file. Open the desired slide and try again."
+  },
+  "saveFailed": {
+    "message": "Chrome could not save the file."
+  },
+  "savedOtherFolder": {
+    "message": "File saved. Chrome chose another folder."
+  },
+  "photoSaved": {
+    "message": "Photo saved"
+  },
+  "videoSaved": {
+    "message": "Video saved"
+  },
+  "postFirst": {
+    "message": "Download the first file of the post"
+  },
+  "postOpen": {
+    "message": "Download the open photo or video"
+  },
+  "openLoader": {
+    "message": "Open the profile downloader"
+  },
+  "fromProfile": {
+    "message": "↓ Download from profile"
+  },
+  "tabRefresh": {
+    "message": "Refresh the Instagram tab and click the icon again"
+  },
+  "invalidTarget": {
+    "message": "Invalid address or file name."
+  },
+  "secondTab": {
+    "message": "Could not open the second profile tab."
+  },
+  "zipPath": {
+    "message": "Could not determine the ZIP archive path."
+  },
+  "zipStart": {
+    "message": "Could not start ZIP archiving."
+  },
+  "zipInactive": {
+    "message": "ZIP download is no longer active."
+  },
+  "zipInvalid": {
+    "message": "Invalid ZIP archive address."
+  },
+  "zipSaveFailed": {
+    "message": "Chrome could not save the ZIP archive."
+  },
+  "fileServerBusy": {
+    "message": "The file server is temporarily unavailable."
+  },
+  "zipNoSpace": {
+    "message": "Not enough space to build the ZIP archive."
+  },
+  "zipFailed": {
+    "message": "Could not build or save the ZIP archive."
+  },
+  "rateLimited": {
+    "message": "Instagram temporarily limited requests. Try again later."
+  },
+  "signIn": {
+    "message": "Sign in to Instagram and make sure the posts are available to you."
+  },
+  "instagramError": {
+    "message": "Instagram returned error $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "noLoginData": {
+    "message": "Instagram returned no data. Check that you are signed in and refresh the page."
+  },
+  "noPageData": {
+    "message": "Instagram did not provide data for this page."
+  },
+  "noWebData": {
+    "message": "The Instagram web version did not provide data for this page."
+  },
+  "noPostFiles": {
+    "message": "Instagram did not provide the post files."
+  },
+  "noProfile": {
+    "message": "Instagram did not provide the profile."
+  },
+  "privateProfile": {
+    "message": "Posts from a private profile are not available to you."
+  },
+  "changedPostList": {
+    "message": "Instagram changed the post list format."
+  },
+  "noNextPage": {
+    "message": "Instagram did not provide the next profile page."
+  },
+  "postWithoutId": {
+    "message": "Instagram returned a post without an identifier."
+  },
+  "repeatedPage": {
+    "message": "Instagram repeated a profile page. Try again later."
+  },
+  "postNotDetermined": {
+    "message": "Could not identify the post."
+  },
+  "gridMissing": {
+    "message": "The profile page has no available post grid."
+  },
+  "profileChanged": {
+    "message": "The profile changed while reading posts."
+  },
+  "postAddress": {
+    "message": "Could not determine the post address."
+  },
+  "secondTabRead": {
+    "message": "Could not read the second profile tab."
+  },
+  "serverTimeout": {
+    "message": "The server took too long to respond."
+  },
+  "connectionLost": {
+    "message": "The connection to the server was interrupted."
+  },
+  "serverError": {
+    "message": "The server returned error $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  }
+}
