@@ -126,7 +126,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -File make-zip.ps1
   ошибку.
 - Используется только сеанс Instagram в текущей вкладке — отдельного входа и пароля нет.
 
-Подробно: `privacy-policy.html` (та же страница на семи языках, её URL нужен магазину).
+Подробно: `privacy-policy.html` — та же страница на семи языках, она же опубликована по адресу
+<https://petrles444-source.github.io/instagram-mass-downloader/privacy-policy.html> и указана
+в карточке магазина. Сайт собирается из этого репозитория (ветка `main`, файл `.nojekyll`).
 
 ## Устройство
 
